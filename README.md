@@ -2,6 +2,8 @@
 
 Personal academic website with selected research, education, contact information, and a downloadable CV.
 
+Adapted from [Jon Barron's academic website template](https://github.com/jonbarron/jonbarron.github.io). The page footer credits Jon Barron and links to the original source. Lato fonts are self-hosted; their SIL Open Font License is included in `assets/fonts/OFL.txt`.
+
 Website: https://wang1234123.github.io/
 
 ## Files
